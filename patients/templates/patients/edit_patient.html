@@ -1,0 +1,65 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Patient</title>
+    <link rel="stylesheet" href="{% static 'patients/style.css' %}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Edit Patient Details</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <input type="text"
+               name="name"
+               value="{{ patient.name }}"
+               placeholder="Patient Name"
+               required>
+
+        <br><br>
+
+        <input type="text"
+               name="patient_id"
+               value="{{ patient.patient_id }}"
+               placeholder="Patient ID"
+               required>
+
+        <br><br>
+
+        <input type="text"
+               name="disease"
+               value="{{ patient.disease }}"
+               placeholder="Disease"
+               required>
+
+        <br><br>
+
+        <input type="text"
+               name="phone"
+               value="{{ patient.phone }}"
+               placeholder="Phone Number"
+               required>
+
+        <br><br>
+
+        <button type="submit" class="btn">
+            Update Patient
+        </button>
+
+    </form>
+
+    <br>
+
+    <a href="/view/" class="btn">Back to Patients</a>
+
+</div>
+
+</body>
+</html>

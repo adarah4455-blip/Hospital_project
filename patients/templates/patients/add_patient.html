@@ -1,0 +1,70 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Patient</title>
+    <link rel="stylesheet" href="{% static 'patients/style.css' %}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Add New Patient</h1>
+
+        <form method="POST" onsubmit="return validateForm()">
+            {% csrf_token %}
+
+            <input type="text" id="name" name="name"
+                   placeholder="Patient Name">
+
+            <br><br>
+
+            <input type="text" id="patient_id" name="patient_id"
+                   placeholder="Patient ID">
+
+            <br><br>
+
+            <input type="text" id="disease" name="disease"
+                   placeholder="Disease">
+
+            <br><br>
+
+            <input type="text" id="phone" name="phone"
+                   placeholder="Phone Number">
+
+            <br><br>
+
+            <button type="submit" class="btn">Save Patient</button>
+
+        </form>
+
+        <br>
+
+        <a href="/" class="btn">Back to Home</a>
+
+    </div>
+
+    <script>
+        function validateForm() {
+
+            let name = document.getElementById("name").value;
+            let patient_id = document.getElementById("patient_id").value;
+            let disease = document.getElementById("disease").value;
+            let phone = document.getElementById("phone").value;
+
+            if (name == "" || patient_id == "" ||
+                disease == "" || phone == "") {
+
+                alert("Please fill all the fields!");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+
+</body>
+</html>

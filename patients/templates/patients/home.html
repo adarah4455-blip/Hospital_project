@@ -1,0 +1,36 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Patient Record System</title>
+    <link rel="stylesheet" href="{% static 'patients/style.css' %}">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>🌸 Hospital Patient Record System 🌸</h1>
+
+        <p>
+            ✨ Your little corner of care and kindness! ✨
+            <br>
+            Manage patient records with love and care.
+        </p>
+
+        <a href="{% url 'add_patient' %}" class="btn">
+            ♡ Add Patient
+        </a>
+
+        <a href="{% url 'view_patients' %}" class="btn">
+            ♡ View Patients
+        </a>
+
+        <footer>
+            Made with ♡ | ZIUKE INFOTECH (OPC) PRIVATE LIMITED | 2026
+        </footer>
+
+    </div>
+</body>
+</html>

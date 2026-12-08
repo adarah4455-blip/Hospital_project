@@ -1,0 +1,205 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background:
+        radial-gradient(circle at 10% 10%, #ffe1ed 0, transparent 30%),
+        radial-gradient(circle at 90% 90%, #e5dcff 0, transparent 30%),
+        #fff7fb;
+    color: #51445f;
+    min-height: 100vh;
+    padding: 35px 15px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 45px auto;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.94);
+    padding: 45px;
+    border: 2px solid #f5d9eb;
+    border-radius: 28px;
+    box-shadow: 0 12px 35px rgba(192, 145, 190, 0.16);
+    position: relative;
+}
+
+.container::before {
+    content: "🌸";
+    position: absolute;
+    top: -28px;
+    left: 35px;
+    font-size: 38px;
+}
+
+.container::after {
+    content: "✦";
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #d9a7e8;
+    font-size: 30px;
+}
+
+h1 {
+    color: #b45d91;
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 18px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #81738e;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 27px;
+    margin: 10px 6px;
+    background: linear-gradient(135deg, #ed9ec5, #b99be8);
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(190, 135, 190, 0.2);
+    transition: 0.25s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(190, 135, 190, 0.3);
+}
+
+input {
+    width: 85%;
+    max-width: 450px;
+    padding: 14px 18px;
+    border: 2px solid #f0d9eb;
+    border-radius: 15px;
+    background: #fff9fd;
+    color: #51445f;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #c59cde;
+    box-shadow: 0 0 0 4px #f5e9fb;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 15px;
+    background: white;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+th {
+    background: #f6ddec;
+    color: #98577e;
+    padding: 16px 10px;
+}
+
+td {
+    padding: 14px 10px;
+    border-bottom: 1px solid #f5e8f1;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:nth-child(even) {
+    background: #fff8fc;
+}
+
+td a {
+    color: #a66cc1;
+    font-weight: 800;
+    text-decoration: none;
+    margin: 4px;
+}
+
+td a:hover {
+    color: #d46c9f;
+    text-decoration: underline;
+}
+
+td button {
+    padding: 7px 13px;
+    background: #f5a6b8;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-family: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+td button:hover {
+    background: #e47f9b;
+}
+
+footer {
+    margin-top: 40px;
+    color: #aa94ad;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .container {
+        width: 100%;
+        padding: 35px 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    th, td {
+        padding: 9px 5px;
+    }
+
+    input {
+        width: 100%;
+    }
+   body {
+    background:
+        radial-gradient(circle at 10% 10%, #ffe1ed 0, transparent 30%),
+        radial-gradient(circle at 90% 90%, #e5dcff 0, transparent 30%),
+        #fff7fb !important;
+}
+
+h1 {
+    color: #b45d91 !important;
+}
+
+.btn {
+    background: linear-gradient(135deg, #ed9ec5, #b99be8) !important;
+    color: white !important;
+}
+}
